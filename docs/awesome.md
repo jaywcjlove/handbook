@@ -18,6 +18,7 @@
 - [~~Github Follower排行榜~~](http://www.githubrank.com/)
 - [Github中国用户排名，仓库排名趋势榜](http://jaywcjlove.github.io/github-rank/)
 - [Gitstar Ranking](https://gitstar-ranking.com)
+- [GitRanks · GitHub Rankings, Analytics & README Badges](https://gitranks.com/)
 - [按语言和位置对每个 GitHub 用户和存储库进行排名](https://stardev.io/)
 - [Githuber.cn星榜](https://githuber.cn/)
 - [GitHub 星星历史记录](https://star-history.com/)
