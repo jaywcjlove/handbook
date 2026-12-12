@@ -132,6 +132,7 @@
 - [求字体](http://www.qiuziti.com/) 字体识别与搜索
 - [color-space](http://colorjs.github.io/color-space/) 颜色转化工具。
 - [Track Awesome List](https://www.trackawesomelist.com/) 追踪每个 Awesome 清单的更新，可以及时查看每天新增哪些资源。
+- [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/) 中英双语开源免费软件替代清单与实测对比导航（覆盖 PDF、C盘清理、大文件传输、无水印录屏、远程桌面、解压与办公等高频场景）
 
 ## 在线代码编辑
 
