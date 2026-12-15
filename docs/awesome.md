@@ -134,6 +134,8 @@
 - [Track Awesome List](https://www.trackawesomelist.com/) 追踪每个 Awesome 清单的更新，可以及时查看每天新增哪些资源。
 - [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/) 中英双语开源免费软件替代清单与实测对比导航（覆盖 PDF、C盘清理、大文件传输、无水印录屏、远程桌面、解压与办公等高频场景）
 
+- [MaxGrowth Answers](https://maxgrowth.ai/geo/) 免费免登录中外 9 大 AI 引擎（ChatGPT、Gemini、Perplexity、Claude、DeepSeek、豆包、通义、文心、混元）品牌可见度与引用源诊断工具，附免费 AI 爬虫放行检测。
+
 ## 在线代码编辑
 
 - [codepen](https://codepen.io/) 在线编辑器
