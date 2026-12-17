@@ -125,6 +125,7 @@
 - [doka](https://doka.photo/) 一个使用 WebGL 技术搭建的在线图像编辑器，使用非常流畅。
 - [Publisheet](https://www.publisheet.com/) Excel 表格转为网页表格的在线工具。
 - [dbdiagram](https://dbdiagram.io) 在线数据库关系图设计工具。
+- [SpokesX 短视频与口播规划工具集](https://www.spokesx.com/tools) 免登录在线短视频营销规划与合规自检工具集（含 15s–60s 口播语速计时器、TikTok/Reels/Shorts 9:16 安全区可视化预览、A/B Hook 测试矩阵、发布前合成媒体披露清单与视频积分/成本测算器）。
 - [cubic-bezier](https://cubic-bezier.com/)
 - [Animated Bézier Curves](https://www.jasondavies.com/animated-bezier/)
 - [easings](https://easings.net/cn) 缓动函数速查表
