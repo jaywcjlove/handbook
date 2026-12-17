@@ -134,6 +134,7 @@
 - [Track Awesome List](https://www.trackawesomelist.com/) 追踪每个 Awesome 清单的更新，可以及时查看每天新增哪些资源。
 - [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/) 中英双语开源免费软件替代清单与实测对比导航（覆盖 PDF、C盘清理、大文件传输、无水印录屏、远程桌面、解压与办公等高频场景）
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源临床与营养健康计算器集合、15 语言医疗知识目录、5 套 Agent Skills 及免鉴权只读 Remote MCP 服务
+- [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) 跨语言通用的开发者工具精选清单，涵盖命令行、Git、API 客户端、数据库、容器、内网穿透、代码检查和调试工具。
 
 ## 在线代码编辑
 
