@@ -135,6 +135,7 @@
 - [免费无广告软件替代导航](https://aa8601213213.github.io/free-no-ads-tools-2026/zh/) 中英双语开源免费软件替代清单与实测对比导航（覆盖 PDF、C盘清理、大文件传输、无水印录屏、远程桌面、解压与办公等高频场景）
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源临床与营养健康计算器集合、15 语言医疗知识目录、5 套 Agent Skills 及免鉴权只读 Remote MCP 服务
 - [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) 跨语言通用的开发者工具精选清单，涵盖命令行、Git、API 客户端、数据库、容器、内网穿透、代码检查和调试工具。
+- [A7s Builder](https://builder.a7s.ai/zh/) MIT 开源的 Cloudflare 原生 AI 产品全栈脚手架（TanStack Start + Workers/D1/R2、`cf` CLI、3 支付网关 × 3 计费模式、8 语言与内置 A7s Analytics），面向 Codex、Claude Code、Orca 与 Antigravity 等编程 Agent。 [![Open-Source Software][OSS Icon]](https://github.com/A7s-AI/a7s-builder)
 
 ## 在线代码编辑
 
