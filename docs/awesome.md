@@ -136,6 +136,8 @@
 - [Health Vietnam](https://github.com/healthvietnam/healthvietnam.com) 开源临床与营养健康计算器集合、15 语言医疗知识目录、5 套 Agent Skills 及免鉴权只读 Remote MCP 服务
 - [Awesome Dev Tools](https://github.com/open-lists/awesome-dev-tools) 跨语言通用的开发者工具精选清单，涵盖命令行、Git、API 客户端、数据库、容器、内网穿透、代码检查和调试工具。
 
+- [MaxGrowth Answers](https://maxgrowth.ai/geo/) 免费免登录中外 9 大 AI 引擎（ChatGPT、Gemini、Perplexity、Claude、DeepSeek、豆包、通义、文心、混元）品牌可见度与引用源诊断工具，附免费 AI 爬虫放行检测。
+
 ## 在线代码编辑
 
 - [codepen](https://codepen.io/) 在线编辑器
